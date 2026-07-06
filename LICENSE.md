@@ -1,4 +1,4 @@
-# 
+# VIP Quicken ferramentas para Mac OS | Seguro Quicken ferramentas para PC Windows. Com conciliação bancária e acesso offline — otimizado para máximo desempenho em cada plataforma.
 
 
 
